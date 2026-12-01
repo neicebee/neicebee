@@ -1,4 +1,4 @@
-## Info for f1r3_r41n
+## Infomation about f1r3_r41n
 
 **🫠🫠🫠**
 
