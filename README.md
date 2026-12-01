@@ -4,6 +4,8 @@
 
 I pursue **uninhibited behavior and flexible thinking**...
 
+**🫠🫠🫠**
+
 ---
 
 [![SoundBadge](https://sound-badge.vercel.app/api/card.svg?url=https%3A%2F%2Fyoutu.be%2FWfLOruUQR9Q%3Fsi%3DIUfp3FpOFdYo-3Ie&theme=terminal)](https://youtu.be/WfLOruUQR9Q?si=IUfp3FpOFdYo-3Ie)
